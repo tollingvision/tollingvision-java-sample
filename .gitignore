@@ -11,3 +11,4 @@
 **/*.bgv
 /nbproject/
 **/*.csv
+test.sh

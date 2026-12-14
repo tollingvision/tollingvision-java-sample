@@ -192,7 +192,6 @@ public class TollingVisionSample {
 
     private static Map<String, List<File>> groupImages(List<File> files, String groupRegex) {
         Pattern groupPattern = Pattern.compile(groupRegex);
-
         return files.stream().collect(Collectors.groupingBy(file -> {
             Matcher matcher = groupPattern.matcher(file.getName());
             return matcher.find() ? matcher.group(1) : "ungrouped";

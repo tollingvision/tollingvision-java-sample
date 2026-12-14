@@ -58,7 +58,7 @@ java -cp target:target/* com.smartcloudsolutions.tollingvision.TollingVisionSamp
 | `<THREAD_COUNT>`  | Number of parallel requests (max allowed by your license). |
 | `<IMAGE_FOLDER>`  | Path to the folder containing images to analyze. |
 | `<RESULT_FILE>`   | File path where results will be saved (CSV format). |
-| `<GROUP_PATTERN>` | Regex to group images for analysis (e.g., `"^.{7}"` groups by the first 7 characters). The first match group is used as the group key. |
+| `<GROUP_PATTERN>` | Regex to group images for analysis (e.g., `"^(.{7})"` groups by the first 7 characters). The first match group is used as the group key. |
 | `<FRONT_PATTERN>` | Regex to detect front images within a group (e.g., `".*front.*"`). |
 | `<REAR_PATTERN>`  | Regex to detect rear images within a group (e.g., `".*rear.*"`). |
 | `<OVERVIEW_PATTERN>` | Regex to detect overview images (e.g., `".*scene.*"`). |
